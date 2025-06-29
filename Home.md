@@ -22,4 +22,8 @@ mv /fastshare/.../XAEM-binary-0.1.1-cq/lib/librt.so.1 \
 ```
 This forces `TxIndexer` to use `/lib64/librt.so.1` from the system, avoiding version issues
 
-
+### OSEA Problem eqtl
+#### Problem
+Error: Duplicated SNP IDs found: 22_51238249_A_C_b37 .(Untill now, sex chromsomes is not supported)
+#### Solution
+Change X chromsome to 23 chromsome in bim file
